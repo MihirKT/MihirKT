@@ -129,8 +129,8 @@ mindset:  research → product
 ## <img src="https://media.giphy.com/media/iPj5oRtJzQGxwzuyKV/giphy.gif" width="26" alt="Analytics" /> GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.birajgroup.workers.dev/api?username=MihirKT&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.birajgroup.workers.dev/api/top-langs/?username=MihirKT&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.birajgroup.workers.dev/api?username=MihirKT&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.birajgroup.workers.dev/api/top-langs/?username=MihirKT&layout=compact&hide_border=true&langs_count=8&hide=typescript,html,astro,javascript,css,scss,c,dart,java,shell&custom_title=AI%20%2F%20ML%20Languages&theme=tokyonight" alt="Top languages" />
 </div>
 
 <div align="center">
@@ -139,11 +139,11 @@ mindset:  research → product
 
 <!-- ===================== PINNED REPOS ===================== -->
 <div align="center">
-  <a href="https://github.com/MihirKT/House-Price-Prediction">
-    <img src="https://github-readme-stats.birajgroup.workers.dev/api/pin/?username=MihirKT&repo=House-Price-Prediction&hide_border=true&theme=tokyonight" alt="House Price Prediction repository" />
+  <a href="https://github.com/MihirKT/Crop-and-weed-detection">
+    <img src="https://github-readme-stats.birajgroup.workers.dev/api/pin/?username=MihirKT&repo=Crop-and-weed-detection&hide_border=true&theme=tokyonight" alt="Crop and weed detection repository" />
   </a>
-  <a href="https://github.com/MihirKT/IrisClassification">
-    <img src="https://github-readme-stats.birajgroup.workers.dev/api/pin/?username=MihirKT&repo=IrisClassification&hide_border=true&theme=tokyonight" alt="Iris Classification repository" />
+  <a href="https://github.com/MihirKT/Study-Concierge-An-AI-Agent-That-Rebalances-Student-Study-Plans">
+    <img src="https://github-readme-stats.birajgroup.workers.dev/api/pin/?username=MihirKT&repo=Study-Concierge-An-AI-Agent-That-Rebalances-Student-Study-Plans&hide_border=true&theme=tokyonight" alt="Study Concierge AI agent repository" />
   </a>
 </div>
 
