@@ -117,18 +117,18 @@ mindset:  research → product
 ## <img src="https://media.giphy.com/media/iPj5oRtJzQGxwzuyKV/giphy.gif" width="26"> GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MihirKT&show_icons=true&count_private=true&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MihirKT&layout=compact&hide_border=true&langs_count=8&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="langs" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MihirKT&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MihirKT&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="langs" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MihirKT&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MihirKT&theme=tokyonight&hide_border=true" alt="streak" />
 </div>
 
 <!-- ===================== PINNED REPOS ===================== -->
 <div align="center">
-  <a href="https://github.com/MihirKT/House-Price-Prediction"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=House-Price-Prediction&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" /></a>
-  <a href="https://github.com/MihirKT/IrisClassification"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=IrisClassification&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" /></a>
+  <a href="https://github.com/MihirKT/House-Price-Prediction"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=House-Price-Prediction&hide_border=true&theme=tokyonight" /></a>
+  <a href="https://github.com/MihirKT/IrisClassification"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=IrisClassification&hide_border=true&theme=tokyonight" /></a>
 </div>
 
 <br/>
@@ -147,11 +147,14 @@ mindset:  research → product
 ## <img src="https://media.giphy.com/media/dsmIyFjf0SSo4ipiWh/giphy.gif" width="24"> Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MihirKT&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="activity" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MihirKT&theme=tokyo-night&hide_border=true" alt="activity" />
 </div>
 
+<!-- ===================== NIGHT SCENE ===================== -->
+<!-- Replace src below with your chosen GIF.
+     Recommended: upload the gif to this repo at assets/scene.gif, then use src="assets/scene.gif" -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MihirKT/MihirKT/output/snake.svg" alt="snake" />
+  <img src="assets/scene.gif" width="500" alt="night vibe" />
 </div>
 
 <!-- ===================== FOOTER ===================== -->
