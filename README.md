@@ -129,8 +129,8 @@ mindset:  research → product
 ## <img src="https://media.giphy.com/media/iPj5oRtJzQGxwzuyKV/giphy.gif" width="26" alt="Analytics" /> GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MihirKT&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MihirKT&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.birajgroup.workers.dev/api?username=MihirKT&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.birajgroup.workers.dev/api/top-langs/?username=MihirKT&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Top languages" />
 </div>
 
 <div align="center">
@@ -140,10 +140,10 @@ mindset:  research → product
 <!-- ===================== PINNED REPOS ===================== -->
 <div align="center">
   <a href="https://github.com/MihirKT/House-Price-Prediction">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=House-Price-Prediction&hide_border=true&theme=tokyonight" alt="House Price Prediction repository" />
+    <img src="https://github-readme-stats.birajgroup.workers.dev/api/pin/?username=MihirKT&repo=House-Price-Prediction&hide_border=true&theme=tokyonight" alt="House Price Prediction repository" />
   </a>
   <a href="https://github.com/MihirKT/IrisClassification">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=IrisClassification&hide_border=true&theme=tokyonight" alt="Iris Classification repository" />
+    <img src="https://github-readme-stats.birajgroup.workers.dev/api/pin/?username=MihirKT&repo=IrisClassification&hide_border=true&theme=tokyonight" alt="Iris Classification repository" />
   </a>
 </div>
 
