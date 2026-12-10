@@ -1,132 +1,125 @@
-<!-- ====== HEADER / BANNER ====== -->
-<a href="https://github.com/MihirKT">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=Mihir%20Tiwari&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-Focused%20Computer%20Engineering%20Student&descAlignY=58&descSize=18" alt="header" />
-</a>
-
-<!-- ====== TYPING ANIMATION ====== -->
+<!-- ===================== BANNER ===================== -->
 <div align="center">
-  <a href="https://github.com/MihirKT">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7F5AF0&center=true&vCenter=true&width=600&lines=AI-Focused+Computer+Engineering+Student;Proficient+Programmer+%7C+ML+Enthusiast;Innovative+Thinker+%7C+Strong+Communicator;Building+intelligent+things+with+Python+%F0%9F%90%8D" alt="Typing SVG" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=160&section=header&text=MIHIR%20TIWARI&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%2F%20Machine%20Learning%20%7C%20Computer%20Engineering&descAlignY=68&descColor=58A6FF&descSize=18" alt="banner" />
 </div>
 
-<!-- ====== PROFILE VIEWS + BADGES ====== -->
+<!-- ===================== SUBTITLE ===================== -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MihirKT&label=Profile%20views&color=7F5AF0&style=flat" alt="profile views" />
-  <a href="https://www.linkedin.com/in/mihir-tiwari-7534b724b">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-  <img src="https://img.shields.io/github/followers/MihirKT?label=Follow&style=social" alt="followers" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+intelligent+systems+with+data.;Machine+Learning+%7C+Deep+Learning+%7C+Data+Science;Turning+complex+problems+into+clean+solutions." alt="typing" />
+</div>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/mihir-tiwari-7534b724b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
+  <a href="https://github.com/MihirKT"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
+  <img src="https://img.shields.io/badge/dynamic/json?color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS&query=value&url=https://api.countapi.xyz/get/MihirKT.github/views" alt="views" />
 </div>
 
 <br/>
 
-<!-- ====== ABOUT ME ====== -->
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> About Me
+<!-- ===================== ABOUT ===================== -->
+<table>
+<tr>
+<td width="60%" valign="top">
 
-```python
-class MihirTiwari:
-    def __init__(self):
-        self.role      = "AI-Focused Computer Engineering Student"
-        self.languages = ["Python", "Dart"]
-        self.focus     = ["Machine Learning", "Deep Learning", "Data Science"]
-        self.traits    = ["Innovative Thinker", "Strong Communicator"]
-        self.currently = "Building ML models & exploring AI"
+### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"> About
 
-    def say_hi(self):
-        print("Thanks for visiting! Let's build something intelligent 🚀")
+I am an **AI-focused Computer Engineering student** who builds and ships machine-learning solutions — from predictive models to end-to-end data pipelines.
+
+- 🔭 Currently building **ML models and AI applications**
+- 🌱 Deepening **deep learning, MLOps and system design**
+- 🤝 Open to **collaboration & internship opportunities**
+- 🎯 Goal: **contribute to high-impact open-source AI**
+
+</td>
+<td width="40%" valign="top">
+
+### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26"> Focus
+
+```yaml
+role:     ML Engineer (student)
+domains:  [ML, Deep Learning, Data Science]
+stack:    Python · TensorFlow · scikit-learn
+building: intelligent, data-driven apps
+mindset:  ship clean, ship smart
 ```
 
-- 🔭 Working on **Machine Learning & AI projects**
-- 🌱 Learning **deep learning, model deployment & system design**
-- 👯 Open to collaborate on **open-source ML / data-science projects**
-- 💬 Ask me about **Python, scikit-learn, TensorFlow**
-- ⚡ Fun fact: **1,231+ contributions in the last year**
+</td>
+</tr>
+</table>
 
 <br/>
 
-<!-- ====== TECH STACK ====== -->
-## 🧰 Languages & Tools
+<!-- ===================== TECH STACK ===================== -->
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="28"> Tech Stack
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,pytorch,dart,flutter,jupyter,git,github,vscode,anaconda,numpy&perline=6" alt="tech stack" />
-</div>
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
-<br/>
+**ML / Data**
+<p>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+</p>
 
-<!-- ====== GITHUB STATS ====== -->
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MihirKT&show_icons=true&count_private=true&hide_border=true&title_color=7F5AF0&icon_color=2CB67D&text_color=c9d1d9&bg_color=0d1117" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MihirKT&layout=compact&hide_border=true&title_color=7F5AF0&text_color=c9d1d9&bg_color=0d1117" alt="top langs" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MihirKT&hide_border=true&background=0d1117&stroke=7F5AF0&ring=2CB67D&fire=2CB67D&currStreakLabel=7F5AF0" alt="streak" />
-</div>
-
-<br/>
-
-<!-- ====== TROPHIES ====== -->
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MihirKT&theme=algolia&no-frame=true&no-bg=true&margin-w=4&column=7" alt="trophies" />
-</div>
+**Tools**
+<p>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" />
+</p>
 
 <br/>
 
-<!-- ====== FEATURED PROJECTS ====== -->
-## 🚀 Featured Projects
+<!-- ===================== STATS ===================== -->
+## <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="28"> GitHub Analytics
 
 <div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MihirKT&show_icons=true&count_private=true&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MihirKT&layout=compact&hide_border=true&langs_count=8&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="langs" />
+</div>
 
-  <a href="https://github.com/MihirKT/House-Price-Prediction">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=House-Price-Prediction&hide_border=true&title_color=7F5AF0&icon_color=2CB67D&text_color=c9d1d9&bg_color=0d1117" alt="House-Price-Prediction" />
-  </a>
-  <a href="https://github.com/MihirKT/IrisClassification">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=IrisClassification&hide_border=true&title_color=7F5AF0&icon_color=2CB67D&text_color=c9d1d9&bg_color=0d1117" alt="IrisClassification" />
-  </a>
-  <a href="https://github.com/MihirKT/semV">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=semV&hide_border=true&title_color=7F5AF0&icon_color=2CB67D&text_color=c9d1d9&bg_color=0d1117" alt="semV" />
-  </a>
-  <a href="https://github.com/MihirKT/Flip-flop">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=Flip-flop&hide_border=true&title_color=7F5AF0&icon_color=2CB67D&text_color=c9d1d9&bg_color=0d1117" alt="Flip-flop" />
-  </a>
-
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MihirKT&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="streak" />
 </div>
 
 <br/>
 
-<!-- ====== CONTRIBUTION SNAKE ====== -->
-## 🐍 Contribution Graph
+<!-- ===================== PROJECTS ===================== -->
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="26"> Featured Work
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MihirKT/MihirKT/output/snake.svg" alt="snake animation" />
+  <a href="https://github.com/MihirKT/House-Price-Prediction"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=House-Price-Prediction&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" /></a>
+  <a href="https://github.com/MihirKT/IrisClassification"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=IrisClassification&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" /></a>
 </div>
-
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MihirKT&bg_color=0d1117&color=7F5AF0&line=2CB67D&point=ffffff&area=true&hide_border=true" alt="activity graph" />
+  <a href="https://github.com/MihirKT/semV"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=semV&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" /></a>
+  <a href="https://github.com/MihirKT/Flip-flop"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=Flip-flop&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" /></a>
 </div>
 
 <br/>
 
-<!-- ====== CONNECT ====== -->
-## 🤝 Connect With Me
+<!-- ===================== ACTIVITY ===================== -->
+## <img src="https://media.giphy.com/media/iPj5oRtJzQGxwzuyKV/giphy.gif" width="26"> Contribution Activity
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/mihir-tiwari-7534b724b">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-  <a href="https://github.com/MihirKT">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" />
-  </a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MihirKT&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="activity" />
 </div>
 
-<!-- ====== FOOTER ====== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=120&section=footer" alt="footer" />
-
 <div align="center">
-  <i>⭐️ From <a href="https://github.com/MihirKT">MihirKT</a></i>
+  <img src="https://raw.githubusercontent.com/MihirKT/MihirKT/output/snake.svg" alt="snake" />
+</div>
+
+<br/>
+
+<!-- ===================== FOOTER ===================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161B22,100:0D1117&height=70&section=footer&text=Let's%20build%20something%20intelligent.&fontColor=58A6FF&fontSize=16&fontAlignY=55" alt="footer" />
 </div>
