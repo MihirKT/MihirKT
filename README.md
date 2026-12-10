@@ -1,17 +1,19 @@
 <!-- ===================== BANNER ===================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=160&section=header&text=MIHIR%20TIWARI&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%2F%20Machine%20Learning%20%7C%20Computer%20Engineering&descAlignY=68&descColor=58A6FF&descSize=18" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=170&section=header&text=MIHIR%20TIWARI&fontSize=56&fontColor=FFFFFF&fontAlignY=40&desc=AI%20%2F%20ML%20Developer%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20LLM%20Engineering&descAlignY=66&descColor=58A6FF&descSize=17" alt="banner" />
 </div>
 
-<!-- ===================== SUBTITLE ===================== -->
+<!-- ===================== TYPING ===================== -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+intelligent+systems+with+data.;Machine+Learning+%7C+Deep+Learning+%7C+Data+Science;Turning+complex+problems+into+clean+solutions." alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=AI%2FML+Developer+%40+BirajTech+Services;Building+end-to-end+AI+products+with+LLMs;Generative+AI+%7C+Prompt+Engineering+%7C+MLOps;Turning+AI+research+into+real+products." alt="typing" />
 </div>
 
+<!-- ===================== SOCIAL ===================== -->
 <div align="center">
-  <a href="https://www.linkedin.com/in/mihir-tiwari-7534b724b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
+  <a href="https://www.linkedin.com/in/mihir-tiwari-280803mn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
   <a href="https://github.com/MihirKT"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
-  <img src="https://img.shields.io/badge/dynamic/json?color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS&query=value&url=https://api.countapi.xyz/get/MihirKT.github/views" alt="views" />
+  <a href="mailto:mihirktiwari123@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
+  <img src="https://img.shields.io/badge/Ahmedabad,%20India-34A853?style=for-the-badge&logo=googlemaps&logoColor=white" alt="location" />
 </div>
 
 <br/>
@@ -19,28 +21,31 @@
 <!-- ===================== ABOUT ===================== -->
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="58%" valign="top">
 
-### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"> About
+### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"> About Me
 
-I am an **AI-focused Computer Engineering student** who builds and ships machine-learning solutions — from predictive models to end-to-end data pipelines.
+**AI/ML Developer at BirajTech Services** building end-to-end AI products — from research and dataset creation to model development, deployment, and product strategy.
 
-- 🔭 Currently building **ML models and AI applications**
-- 🌱 Deepening **deep learning, MLOps and system design**
-- 🤝 Open to **collaboration & internship opportunities**
-- 🎯 Goal: **contribute to high-impact open-source AI**
+- 🧠 Focus: **Generative AI, LLMs, ML, Prompt Engineering, AI automation**
+- 🏗️ Shipped in-house **medical transcription, flight-delay prediction & AI assistant** systems
+- 💰 Secured **$9,000 in AWS credits** for large-scale model training
+- 🎓 **B.Tech Computer Engineering**, Institute of Advanced Research, Gandhinagar (2021–2026)
+- 🤝 I work across engineering, product & business to turn ideas into shipped solutions
 
 </td>
-<td width="40%" valign="top">
+<td width="42%" valign="top">
 
-### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26"> Focus
+### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26"> Snapshot
 
 ```yaml
-role:     ML Engineer (student)
-domains:  [ML, Deep Learning, Data Science]
-stack:    Python · TensorFlow · scikit-learn
-building: intelligent, data-driven apps
-mindset:  ship clean, ship smart
+role:     AI/ML Developer
+company:  BirajTech Services
+based:    Ahmedabad, India
+domains:  [GenAI, LLMs, NLP, MLOps]
+stack:    Python · Django · PyTorch
+models:   Whisper · custom ML
+mindset:  research → product
 ```
 
 </td>
@@ -49,37 +54,67 @@ mindset:  ship clean, ship smart
 
 <br/>
 
-<!-- ===================== TECH STACK ===================== -->
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="28"> Tech Stack
+<!-- ===================== EXPERIENCE ===================== -->
+## <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="26"> Experience
 
-**Languages**
+**🚀 AI/ML Developer — BirajTech Services** · _Jul 2025 – Present_
+- Built core ML models **Vayu** & **Seer** for flight-delay prediction on large-scale engineered datasets
+- Fine-tuned **Whisper Large V3** & **Whisper Turbo** on **1000+ hours** of medical audio for domain transcription
+- Engineered AI features for **iTranscript 360** (Django) and built assistants **FlyBot** & **FlyPlanner**
+- Drove end-to-end AI vision, planning & integration across multiple products; led intern coordination
+
+**🧪 AI & ML Intern — Orange Technolab** · _Feb 2025 – Jun 2025_ — AI/ML automation in recruitment
+**💻 Python/Django Intern — BrainyBeam Technologies** · _May 2024 – Jun 2024_
+**🐍 Python Intern (AICTE OIB-SIP) — Oasis Infobyte** · _Apr 2024 – Jun 2024_
+
+<br/>
+
+<!-- ===================== PROFESSIONAL PROJECTS ===================== -->
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="26"> Key Projects
+
+| Project | Domain | Highlights |
+|---|---|---|
+| **iTranscript 360** | Medical NLP | Whisper fine-tuning on 1000+ hrs, Django AI features |
+| **Vayu & Seer** | Predictive ML | Flight-delay prediction, end-to-end pipelines |
+| **FlyBot / FlyPlanner** | Generative AI | Personalized LLM-driven assistants |
+| **PMS AI** | AI Product | Intelligent automation platform |
+| **PharmaSerialization** | AI Systems | Pharma traceability platform |
+
+<br/>
+
+<!-- ===================== TECH STACK ===================== -->
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="26"> Tech Stack
+
+**Languages & ML**
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-**ML / Data**
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 </p>
 
-**Tools**
+**GenAI & Backend**
 <p>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs-7F5AF0?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-10A37F?style=for-the-badge&logo=openai&logoColor=white" />
+</p>
+
+**Data & Cloud**
+<p>
+  <img src="https://img.shields.io/badge/Apache%20Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" />
 </p>
 
 <br/>
 
 <!-- ===================== STATS ===================== -->
-## <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="28"> GitHub Analytics
+## <img src="https://media.giphy.com/media/iPj5oRtJzQGxwzuyKV/giphy.gif" width="26"> GitHub Analytics
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=MihirKT&show_icons=true&count_private=true&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="stats" />
@@ -90,24 +125,26 @@ mindset:  ship clean, ship smart
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MihirKT&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="streak" />
 </div>
 
-<br/>
-
-<!-- ===================== PROJECTS ===================== -->
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="26"> Featured Work
-
+<!-- ===================== PINNED REPOS ===================== -->
 <div align="center">
   <a href="https://github.com/MihirKT/House-Price-Prediction"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=House-Price-Prediction&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" /></a>
   <a href="https://github.com/MihirKT/IrisClassification"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=IrisClassification&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" /></a>
 </div>
-<div align="center">
-  <a href="https://github.com/MihirKT/semV"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=semV&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" /></a>
-  <a href="https://github.com/MihirKT/Flip-flop"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MihirKT&repo=Flip-flop&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" /></a>
-</div>
+
+<br/>
+
+<!-- ===================== CERTS ===================== -->
+## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="24"> Certifications
+
+- 🏅 **SAP Code Unnati Marathon** — Machine Learning (Intern)
+- 🛰️ **State-Level STTP** — SpaceX Satellite Orbit Meta-Data Analysis with AI
+- 🐍 **AICTE OIB-SIP** — Python Programming Internship (Oasis Infobyte)
+- 🤖 **Artificial Intelligence with Machine Learning (AIML)**
 
 <br/>
 
 <!-- ===================== ACTIVITY ===================== -->
-## <img src="https://media.giphy.com/media/iPj5oRtJzQGxwzuyKV/giphy.gif" width="26"> Contribution Activity
+## <img src="https://media.giphy.com/media/dsmIyFjf0SSo4ipiWh/giphy.gif" width="24"> Activity
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=MihirKT&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="activity" />
@@ -117,9 +154,7 @@ mindset:  ship clean, ship smart
   <img src="https://raw.githubusercontent.com/MihirKT/MihirKT/output/snake.svg" alt="snake" />
 </div>
 
-<br/>
-
 <!-- ===================== FOOTER ===================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161B22,100:0D1117&height=70&section=footer&text=Let's%20build%20something%20intelligent.&fontColor=58A6FF&fontSize=16&fontAlignY=55" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161B22,100:0D1117&height=70&section=footer&text=Let's%20build%20AI%20that%20ships.&fontColor=58A6FF&fontSize=17&fontAlignY=55" alt="footer" />
 </div>
